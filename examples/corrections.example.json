@@ -1,0 +1,13 @@
+{
+  "reviewer": "TEST_ONLY",
+  "speaker_names": {},
+  "changes": [
+    {
+      "id": "U000003",
+      "original_text": "では、最初は五分間で試験することにします。",
+      "corrected_text": "では、最初は5分間で試験することにします。",
+      "speaker": null,
+      "reason": "例示: 表記統一。実音声確認の結果ではありません。"
+    }
+  ]
+}

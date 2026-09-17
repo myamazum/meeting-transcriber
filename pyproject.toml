@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-transcriber-rtx2070"
+version = "1.0.0"
+description = "Japanese diarized meeting transcription and Codex minutes"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Mitsuhiro Yamazumi" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Run the provided ./meeting launcher from the expanded package.
+# GPU dependencies live in Docker, not in the host's Python environment.

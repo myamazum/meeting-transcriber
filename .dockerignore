@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+cache
+input
+out
+.venv
+.pixi
+__pycache__
+*.zip

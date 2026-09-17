@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "language": "ja",
+  "duration_seconds": 20.0,
+  "review_status": "unreviewed",
+  "source": {
+    "name": "EXAMPLE_NOT_REAL_AUDIO.mpeg"
+  },
+  "speakers": {
+    "SPEAKER_00": null,
+    "SPEAKER_01": null
+  },
+  "utterances": [
+    {
+      "id": "U000001",
+      "start": 0.0,
+      "end": 4.0,
+      "speaker": "SPEAKER_00",
+      "text": "今日は録音処理の試験について確認します。",
+      "flags": []
+    },
+    {
+      "id": "U000002",
+      "start": 4.2,
+      "end": 8.0,
+      "speaker": "SPEAKER_01",
+      "text": "最初に五分間の録音で確認する案を提案します。",
+      "flags": []
+    },
+    {
+      "id": "U000003",
+      "start": 8.2,
+      "end": 12.0,
+      "speaker": "SPEAKER_00",
+      "text": "では、最初は五分間で試験することにします。",
+      "flags": []
+    },
+    {
+      "id": "U000004",
+      "start": 12.2,
+      "end": 17.0,
+      "speaker": "SPEAKER_01",
+      "text": "結果の確認は私が担当します。期限はまだ決めていません。",
+      "flags": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Selected direct dependencies. This is NOT a full resolver-generated lockfile.
+# Resolved transitive versions are captured inside the built image and each job.
+whisperx==3.8.6
+faster-whisper==1.2.1
+ctranslate2==4.6.0
+pyannote-audio==4.0.4
+transformers==4.57.6
+huggingface-hub==0.36.0
+torchcodec==0.7.0
+numpy==2.2.6
+pandas==2.2.3
+nltk==3.9.4

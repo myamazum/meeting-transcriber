@@ -1,0 +1,9 @@
+# Prevent transitive dependencies from replacing the selected CUDA 12.8 PyTorch set.
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0
+torchcodec==0.7.0
+transformers==4.57.6
+huggingface-hub==0.36.0
+numpy==2.2.6
+pandas==2.2.3

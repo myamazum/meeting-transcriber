@@ -1,0 +1,17 @@
+{
+  "language": "ja",
+  "model": "large-v3",
+  "compute_type": "int8_float16",
+  "batch_size": 2,
+  "device": "cuda",
+  "align_device": "cuda",
+  "diarize_device": "cuda",
+  "diarization_model": "pyannote/speaker-diarization-community-1",
+  "segmentation_batch_size": 8,
+  "embedding_batch_size": 8,
+  "cpu_threads": 4,
+  "num_speakers": null,
+  "min_speakers": null,
+  "max_speakers": null,
+  "initial_prompt": ""
+}

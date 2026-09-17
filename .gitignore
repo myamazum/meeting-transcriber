@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+cache/**
+!cache/.gitkeep
+input/**
+!input/.gitkeep
+out/**
+!out/.gitkeep
+__pycache__/
+*.py[cod]
+.venv/
+.pixi/
+*.log

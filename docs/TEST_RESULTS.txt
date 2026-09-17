@@ -1,0 +1,68 @@
+test_ambiguity_not_invented (test_core.AlignmentTests.test_ambiguity_not_invented) ... ok
+test_empty_asr_stays_empty (test_core.AlignmentTests.test_empty_asr_stays_empty) ... ok
+test_interval_assignment (test_core.AlignmentTests.test_interval_assignment) ... ok
+test_long_nested_interval_index (test_core.AlignmentTests.test_long_nested_interval_index) ... ok
+test_markdown_contains_evidence_anchor (test_core.AlignmentTests.test_markdown_contains_evidence_anchor) ... ok
+test_mixed_japanese_english_preserved (test_core.AlignmentTests.test_mixed_japanese_english_preserved) ... ok
+test_out_of_range_alignment_stops (test_core.AlignmentTests.test_out_of_range_alignment_stops) ... ok
+test_overlap_detection (test_core.AlignmentTests.test_overlap_detection) ... ok
+test_sparse_coverage_is_unknown (test_core.AlignmentTests.test_sparse_coverage_is_unknown) ... ok
+test_turn_split_without_text_loss (test_core.AlignmentTests.test_turn_split_without_text_loss) ... ok
+test_unaligned_digit_falls_back_without_loss (test_core.AlignmentTests.test_unaligned_digit_falls_back_without_loss) ... ok
+test_unmatched_tokens_fall_back (test_core.AlignmentTests.test_unmatched_tokens_fall_back) ... ok
+test_atomic_json_roundtrip (test_core.CommonTests.test_atomic_json_roundtrip) ... ok
+test_cloud_diarizer_rejected (test_core.CommonTests.test_cloud_diarizer_rejected) ... ok
+test_duplicate_id_rejected (test_core.CommonTests.test_duplicate_id_rejected) ... ok
+test_nan_not_serialized (test_core.CommonTests.test_nan_not_serialized) ... ok
+test_nonfinite_time_rejected (test_core.CommonTests.test_nonfinite_time_rejected) ... ok
+test_path_traversal_rejected (test_core.CommonTests.test_path_traversal_rejected) ... ok
+test_settings_default (test_core.CommonTests.test_settings_default) ... ok
+test_speaker_constraint_conflict (test_core.CommonTests.test_speaker_constraint_conflict) ... ok
+test_timestamp (test_core.CommonTests.test_timestamp) ... ok
+test_undefined_speaker_rejected (test_core.CommonTests.test_undefined_speaker_rejected) ... ok
+test_valid_transcript (test_core.CommonTests.test_valid_transcript) ... ok
+test_zero_batch_rejected (test_core.CommonTests.test_zero_batch_rejected) ... ok
+test_checkpoint_tampering_is_rejected (test_core.ExecutionTests.test_checkpoint_tampering_is_rejected) ... ok
+test_codex_minutes_feature_is_preserved (test_core.ExecutionTests.test_codex_minutes_feature_is_preserved) ... ok
+test_failure_prints_log_tail (test_core.ExecutionTests.test_failure_prints_log_tail) ... [asr] 開始: 日本語文字起こし（詳細: logs/asr.log）
+ok
+test_progress_line_is_visible (test_core.ExecutionTests.test_progress_line_is_visible) ... ok
+test_real_mpeg_audio_extraction (test_core.ExecutionTests.test_real_mpeg_audio_extraction) ... ok
+test_stage_failure_is_not_completed (test_core.ExecutionTests.test_stage_failure_is_not_completed) ... [bad] 開始: bad（詳細: logs/bad.log）
+ok
+test_stage_logs_redact_hf_tokens (test_core.ExecutionTests.test_stage_logs_redact_hf_tokens) ... [ok] 開始: ok（詳細: logs/ok.log）
+[ok] 完了: 1.6 秒
+ok
+test_worker_uses_pyannote_vad_not_silero (test_core.ExecutionTests.test_worker_uses_pyannote_vad_not_silero) ... ok
+test_cloud_consent_required_before_processing (test_core.MinutesTests.test_cloud_consent_required_before_processing) ... ok
+test_empty_transcript_not_sent (test_core.MinutesTests.test_empty_transcript_not_sent) ... ok
+test_invalid_codex_json_not_promoted (test_core.MinutesTests.test_invalid_codex_json_not_promoted) ... ok
+test_long_transcript_not_truncated (test_core.MinutesTests.test_long_transcript_not_truncated) ... ok
+test_missing_reference_rejected (test_core.MinutesTests.test_missing_reference_rejected) ... ok
+test_mock_codex_failure_preserves_transcript (test_core.MinutesTests.test_mock_codex_failure_preserves_transcript) ... ok
+test_mock_codex_integration_and_stale_detection (test_core.MinutesTests.test_mock_codex_integration_and_stale_detection) ... ok
+test_no_evidence_rejected (test_core.MinutesTests.test_no_evidence_rejected) ... ok
+test_nullable_owner_and_deadline (test_core.MinutesTests.test_nullable_owner_and_deadline) ... ok
+test_request_omits_source_file_metadata (test_core.MinutesTests.test_request_omits_source_file_metadata) ... ok
+test_schema_and_references (test_core.MinutesTests.test_schema_and_references) ... ok
+test_undefined_json_field_rejected (test_core.MinutesTests.test_undefined_json_field_rejected) ... ok
+test_audit_markdown_retains_flags_and_unknown (test_core.ReadableRenderTests.test_audit_markdown_retains_flags_and_unknown) ... ok
+test_block_limits_prevent_overlong_merge (test_core.ReadableRenderTests.test_block_limits_prevent_overlong_merge) ... ok
+test_bridge_does_not_change_canonical_transcript (test_core.ReadableRenderTests.test_bridge_does_not_change_canonical_transcript) ... ok
+test_existing_minutes_links_have_targets_in_readable_markdown (test_core.ReadableRenderTests.test_existing_minutes_links_have_targets_in_readable_markdown) ... ok
+test_long_unknown_is_not_absorbed (test_core.ReadableRenderTests.test_long_unknown_is_not_absorbed) ... ok
+test_overlap_unknown_is_not_absorbed (test_core.ReadableRenderTests.test_overlap_unknown_is_not_absorbed) ... ok
+test_readable_markdown_retains_every_evidence_anchor (test_core.ReadableRenderTests.test_readable_markdown_retains_every_evidence_anchor) ... ok
+test_same_speaker_is_grouped_for_readability (test_core.ReadableRenderTests.test_same_speaker_is_grouped_for_readability) ... ok
+test_single_speaker_mode_displays_all_unknown_as_sole_speaker (test_core.ReadableRenderTests.test_single_speaker_mode_displays_all_unknown_as_sole_speaker) ... ok
+test_unknown_between_different_speakers_is_not_absorbed (test_core.ReadableRenderTests.test_unknown_between_different_speakers_is_not_absorbed) ... ok
+test_duplicate_correction_stops (test_core.ReviewTests.test_duplicate_correction_stops) ... ok
+test_original_text_mismatch_stops (test_core.ReviewTests.test_original_text_mismatch_stops) ... ok
+test_raw_file_is_unchanged (test_core.ReviewTests.test_raw_file_is_unchanged) ... ok
+test_raw_object_is_not_mutated (test_core.ReviewTests.test_raw_object_is_not_mutated) ... ok
+test_unknown_name_not_identified (test_core.ReviewTests.test_unknown_name_not_identified) ... ok
+
+----------------------------------------------------------------------
+Ran 59 tests in 14.192s
+
+OK

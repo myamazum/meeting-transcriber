@@ -1,0 +1,44 @@
+{
+  "summary": [
+    {
+      "text": "録音処理の試験について確認した。",
+      "evidence_ids": [
+        "U000001"
+      ]
+    }
+  ],
+  "discussions": [
+    {
+      "text": "最初に五分間の録音で確認する案が提案された。",
+      "evidence_ids": [
+        "U000002"
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "text": "最初は五分間で試験する。",
+      "evidence_ids": [
+        "U000003"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "task": "試験結果を確認する。",
+      "owner": "SPEAKER_01",
+      "deadline": null,
+      "evidence_ids": [
+        "U000004"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "text": "結果確認の期限は未定。",
+      "evidence_ids": [
+        "U000004"
+      ]
+    }
+  ]
+}

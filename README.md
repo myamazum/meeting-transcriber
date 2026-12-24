@@ -114,4 +114,4 @@ GPU不要のテストは `bash scripts/test.sh` で実行できます。
 
 ## License
 
-MIT License © 2026 Mitsuhiro Yamazumi。依存ソフトウェア・モデルの利用条件は[参照資料](docs/REFERENCES.md)を確認してください。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 Mitsuhiro Yamazumi。依存ソフトウェア・モデルの利用条件は[参照資料](docs/REFERENCES.md)を確認してください。
